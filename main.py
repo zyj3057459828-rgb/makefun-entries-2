@@ -1,2 +1,2 @@
-ENTRY = "Sorry, my GPS said turn left, my soul said straight, and traffic held a referendum."
+ENTRY = "Product on wet stone, dawn side-light, mist behind, one human hand for scale, no text."
 print(ENTRY)
